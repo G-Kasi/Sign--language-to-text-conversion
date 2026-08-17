@@ -1,3 +1,4 @@
+#sign language to text conversion
 # Importing Libraries
 import numpy as np
 import math
@@ -15,6 +16,7 @@ from PIL import Image, ImageTk
 offset=29
 
 # os.environ["THEANO_FLAGS"] = "device=cuda, assert_no_cpu_op=True"
+
 
 hs=enchant.Dict("en-US")
 hd = HandDetector(maxHands=1)
